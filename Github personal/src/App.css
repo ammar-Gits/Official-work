@@ -1,0 +1,23 @@
+/* Modern Minimal App Styles */
+
+.counter {
+  font-size: 0.9rem;
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  color: var(--accent);
+  background: var(--accent-subtle);
+  border: 1px solid var(--accent);
+  transition: all 0.2s;
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+.counter:hover {
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.15);
+}
+
+.counter:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
